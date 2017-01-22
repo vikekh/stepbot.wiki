@@ -19,7 +19,7 @@ WhereIs
 
 Set your location:
 
-`whereis är på kontoret` 
+    whereis är på kontoret
 
 Find out location of `@user`:
 
